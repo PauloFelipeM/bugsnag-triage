@@ -1,0 +1,2 @@
+# Local, per-user secret config — never commit.
+.env
