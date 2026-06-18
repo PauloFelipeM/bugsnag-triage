@@ -21,18 +21,25 @@ Default flow: **fetch → list → plan → execute**
 
 ## Install
 
-Clone directly into your skills directory as the skill folder:
+Using the [skills CLI](https://github.com/vercel-labs/skills) (works with Claude Code, Cursor, OpenCode, and others):
 
 ```bash
-git clone https://github.com/<you>/bugsnag-triage ~/.claude/skills/bugsnag-triage
+npx skills add PauloFelipeM/bugsnag-triage                 # current project
+npx skills add PauloFelipeM/bugsnag-triage --global        # all projects
+npx skills add PauloFelipeM/bugsnag-triage -a claude-code  # target a specific agent
 ```
 
-(Or copy the folder into your runtime's skills directory.)
+Or clone it straight into your skills directory:
+
+```bash
+git clone https://github.com/PauloFelipeM/bugsnag-triage ~/.claude/skills/bugsnag-triage
+```
 
 ## Setup
 
+In the installed skill folder:
+
 ```bash
-cd ~/.claude/skills/bugsnag-triage
 cp .env.example .env
 ```
 
